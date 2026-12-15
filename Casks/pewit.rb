@@ -8,7 +8,7 @@ cask "pewit" do
   homepage "https://github.com/irfanfaiz25/pewit"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Pewit.app"
 
