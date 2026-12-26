@@ -1,6 +1,6 @@
 cask "pewit" do
-  version "1.0.0-beta.17"
-  sha256 "50e39f602eb07fb70426c36d354b5e5ccf2b8b2ac7846874d4f5162f917095f2"
+  version "1.0.0-beta.18"
+  sha256 "1768f1521c2ce7d8dc7e9cd187695fbd709742118aeb0b1878b5b48c7b57ae00"
 
   url "https://github.com/irfanfaiz25/pewit/releases/download/v#{version}/Pewit_#{version}_aarch64.dmg"
   name "Pewit"
